@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root {
+@theme {
   /* Base Colors */
   --color-primary: #1a1a1a;
   --color-secondary: #2e2e2e;

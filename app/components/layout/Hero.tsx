@@ -3,7 +3,7 @@ import React from 'react'
 
 export default function Hero() {
   return (
-    <div className="container px-6 py-16 mx-auto bg-[#111827] text-gray-100 rounded-2xl shadow-xl">
+    <div className="container px-6 py-16 mx-auto bg-[#111827] text-gray-100 rounded-2xl shadow-xl h-[clac(100vh-150px)] overflow-hidden">
       <div className="items-center lg:flex">
         {/* النصوص */}
         <div className="w-full lg:w-1/2">
@@ -17,7 +17,7 @@ export default function Hero() {
               Shop our latest collection with confidence. Find elegant and stylish clothes for every occasion.
             </p>
 
-            <button className="px-6 py-3 mt-8 text-sm font-medium tracking-wide text-gray-900 uppercase transition-colors duration-300 transform bg-[#FFD700] hover:bg-yellow-400 rounded-lg shadow-md focus:outline-none">
+            <button className="px-6 py-3 mt-8 text-sm font-medium tracking-wide text-gray-900 uppercase transition-colors duration-300 transform bg-accent hover:bg-yellow-400 cursor-pointer hover:text-white rounded-lg shadow-md focus:outline-none">
               Shop Now
             </button>
           </div>
